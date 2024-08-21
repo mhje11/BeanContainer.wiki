@@ -8,7 +8,7 @@
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🌊 테스트6</a> </li>
     </ul>
 
-<h1> 🤡 Test2 </h1>
+<!-- <h1> 🤡 Test2 </h1>
     <details>
         <summary>
             🤖 토글~
@@ -16,4 +16,4 @@
         <ul>
             <li><a href="https://github.com/mhje11/BeanContainer/wiki">토글 tmp</a></li>
         </ul>
-    </details>
+    </details> -->
