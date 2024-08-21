@@ -1,4 +1,4 @@
-# :coffee:BeanContainer
+# ☕BeanContainer
 # 1. BeanContainer
 >취향에 맞는 카페 추천 웹 사이트
 
