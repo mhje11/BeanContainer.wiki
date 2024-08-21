@@ -1,4 +1,4 @@
-<h1> 📃 Pages </h1>
+<h1>📃 Pages </h1>
     <ul>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🏠 HOME</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%8E%A8-Prototyping"> 🎨 Prototyping</a> </li>
