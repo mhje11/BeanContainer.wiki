@@ -19,13 +19,29 @@
 >IntelliJ IDEA
 
 ### 🎨 Front-end
->html, js, css, thymeleaf
+>html
+
+>js
+
+>css
+
+>thymeleaf
 
 ### 🧑‍💻 Back-end
->SpringBoot, Spring Security, JWT, MySQL, Docker
+>SpringBoot
+
+>Spring Security
+
+>JWT
+
+>MySQL
+
+>Docker
 
 ### 🌐  형상 관리 및 배포 도구
->GitHub, AWS
+>GitHub
+
+>AWS
 
 <br>
 
