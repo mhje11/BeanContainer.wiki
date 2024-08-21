@@ -18,32 +18,32 @@
 
 ## 🔧  기술 스택
 ### ⚙️ 개발 IDE
-*IntelliJ IDEA
+* IntelliJ IDEA
 
 ### 🎨 Front-end
-*html
+* html
 
-*js
+* js
 
-*css
+* css
 
-*thymeleaf
+* thymeleaf
 
 ### 🧑‍💻 Back-end
-*SpringBoot
+* SpringBoot
 
-*Spring Security
+* Spring Security
 
-*JWT
+* JWT
 
-*MySQL
+* MySQL
 
-*Docker
+* Docker
 
 ### 🌐  형상 관리 및 배포 도구
-*GitHub
+* GitHub
 
-*AWS
+* AWS
 
 <br>
 
