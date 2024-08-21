@@ -24,12 +24,12 @@
 ### 🧑‍💻 Back-end
 >SpringBoot, Spring Security, JWT, MySQL, Docker
 
-### :globe_with_meridians: 형상 관리 및 배포 도구
+### 🌐 : 형상 관리 및 배포 도구
 >GitHub, AWS
 
 <br>
 
-## :pushpin: 업무 분담
+## 📌 : 업무 분담
 * **임영규**: 팀장, 지도 관리, 간단 리뷰
 * **김지은**: 게시판, 이미지 공통 처리
 * **장민진**: JWT 인증 회원, 관리자 관리, 마이 페이지
