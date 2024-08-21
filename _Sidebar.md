@@ -5,7 +5,7 @@
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%8A-ERD"> 📊 ERD</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%9D-Code-Convention"> 📝 Code Convention</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%8D-Commit-Convention"> 📍 Commit Convention</a> </li>
-        <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📢 Ground Rule</a> </li>
+        <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%A2-Ground-Rule"> 📢 Ground Rule</a> </li>
     </ul>
 
 <!-- <h1> 🤡 Test2 </h1>
