@@ -2,7 +2,7 @@
     <ul>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🏠 HOME</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🎨 Prototyping</a> </li>
-        <li><a href="https://github.com/mhje11/BeanContainer/wiki">  ERD</a> </li>
+        <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📊 ERD</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🐜 테스트4</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🌚 테스트5</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🌊 테스트6</a> </li>
