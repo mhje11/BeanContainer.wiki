@@ -2,7 +2,7 @@
     <ul>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🏠 HOME</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🎨 Prototyping</a> </li>
-        <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📊 ERD</a> </li>
+        <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%8A-ERD"> 📊 ERD</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📝 Code Convention</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📍 Commit Convention</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 📢 Ground Rule</a> </li>
