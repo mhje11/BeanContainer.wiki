@@ -7,13 +7,3 @@
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%8D-Commit-Convention"> 📍 Commit Convention</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki/%F0%9F%93%A2-Ground-Rule"> 📢 Ground Rule</a> </li>
     </ul>
-
-<!-- <h1> 🤡 Test2 </h1>
-    <details>
-        <summary>
-            🤖 토글~
-        </summary>
-        <ul>
-            <li><a href="https://github.com/mhje11/BeanContainer/wiki">토글 tmp</a></li>
-        </ul>
-    </details> -->
