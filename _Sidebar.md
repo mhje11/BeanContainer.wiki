@@ -1,6 +1,6 @@
-<h1> 🦷 Test1 </h1>
+<h1> 📃 Pages </h1>
     <ul>
-        <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🦗 테스트1</a> </li>
+        <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🏠 HOME</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🍺 테스트2</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🪖 테스트3</a> </li>
         <li><a href="https://github.com/mhje11/BeanContainer/wiki"> 🐜 테스트4</a> </li>
